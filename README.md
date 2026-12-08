@@ -613,6 +613,7 @@ Standalone tools for converting CAD files for import into Blender.
 | **SimLab CAD Composer** | Windows, macOS | DWG, DXF, 3D PDF, DWF | FBX, OBJ, glTF | Commercial |
 | **Mayo** | Windows | STEP, IGES | glTF, OBJ | GPL-3.0 |
 | **Gltf-Pipeline** | Windows, macOS, Linux | glTF | OBJ, STL | MIT |
+| **[SVGtoSTL](https://svgtostl.org/)** | Browser (Desktop & Mobile) | SVG, PNG, JPG, STL | STL, 3MF, glTF/GLB, OBJ, SVG | Free (client-side; core engines MIT) |
 
 ---
 
